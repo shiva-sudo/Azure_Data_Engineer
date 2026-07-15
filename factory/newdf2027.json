@@ -1,0 +1,15 @@
+{
+	"name": "newdf2027",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2340e377-fbcf-4ba5-a227-db19a2ec87d3",
+		"tenantId": "58872986-f45c-414b-b234-c5b071ff7256"
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"name": "DS_Customer_Target",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_AzureSQL",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "Customer_Target"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
